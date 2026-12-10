@@ -1,5 +1,4 @@
-﻿using Catalog.API.Requests;
-using Catalog.Application.DTOs;
+﻿using Catalog.Application.DTOs;
 using Catalog.Application.Mappers;
 using Catalog.Application.Queries;
 using Catalog.Application.Responses;
