@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/Catalog/">
+    <Project Path="Services/Catalog/Catalog.API/Catalog.API.csproj" Id="3c4d69eb-314a-4558-b012-826e49f3c778" />
+    <Project Path="Services/Catalog/Catalog.Application/Catalog.Application.csproj" Id="49925bdd-e15f-4af8-8f47-3e999be5cff2" />
+    <Project Path="Services/Catalog/Catalog.Core/Catalog.Core.csproj" Id="9742118b-7453-4ad1-bf8b-a4c9e29568fa" />
+    <Project Path="Services/Catalog/Catalog.Infrastructure/Catalog.Infrastructure.csproj" Id="76d14865-37e8-4a74-8f29-7746f80fe8d0" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="Shared/Shared.csproj" Id="bea6e8e7-a74f-4591-95ba-02355eda2b13" />
+</Solution>

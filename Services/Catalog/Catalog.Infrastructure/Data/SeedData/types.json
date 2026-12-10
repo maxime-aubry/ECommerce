@@ -1,0 +1,46 @@
+[
+  {
+    "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+    "Name": "Mandarinier"
+  },
+  {
+    "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+    "Name": "Citronnier et hybrides"
+  },
+  {
+    "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+    "Name": "Oranger et hybrides"
+  },
+  {
+    "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+    "Name": "Yuzu et apparentés"
+  },
+  {
+    "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+    "Name": "Kumquat et hybrides"
+  },
+  {
+    "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+    "Name": "Poncirus et hybrides"
+  },
+  {
+    "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+    "Name": "Pomelo et pamplemoussier"
+  },
+  {
+    "Id": "1d985f2e-8bed-46a3-8c2f-2683fd004db3",
+    "Name": "Papeda et hybrides"
+  },
+  {
+    "Id": "51fe63c0-9519-4eb0-bf3c-d522b37d25d8",
+    "Name": "Bigaradier et hybrides"
+  },
+  {
+    "Id": "d8692244-85e5-4fb5-a8fc-b344ba8e9f82",
+    "Name": "Agrumes australiens"
+  },
+  {
+    "Id": "ef886f17-10af-468e-a845-3d33dca68943",
+    "Name": "Tangor et tangelo"
+  }
+]
