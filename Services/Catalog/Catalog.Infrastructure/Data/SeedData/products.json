@@ -1,0 +1,1872 @@
+[
+  {
+    "Id": "d20dea4c-de2f-4197-80f1-b9e784bd90ee",
+    "Name": "Satsuma Owari",
+    "Summary": "Mandarine douce et généralement sans pépins.",
+    "Description": "Maturité automnale ; arbre adulte pouvant supporter environ -10 à -12 °C lors de gels brefs.",
+    "ImageFile": "images/products/satsuma-owari.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "b789e75d-6b31-4808-a352-eedae35cfd03",
+    "Name": "Satsuma Okitsu",
+    "Summary": "Mandarine précoce et juteuse.",
+    "Description": "Récolte précoce intéressante en climat frais ; rusticité indicative -10 °C.",
+    "ImageFile": "images/products/satsuma-okitsu.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 44.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "41469a7a-2704-40c9-a55f-f5592e94f84f",
+    "Name": "Satsuma Miyagawa",
+    "Summary": "Mandarine précoce à peau fine.",
+    "Description": "Bonne adaptation aux étés modérés ; rusticité indicative -10 °C.",
+    "ImageFile": "images/products/satsuma-miyagawa.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "2d8e39c6-ebb8-472a-92a8-8dec97ae319c",
+    "Name": "Ichang lemon",
+    "Summary": "Agrume acidulé à gros fruits.",
+    "Description": "Hybride rustique utilisé pour son jus et son zeste ; rusticité indicative -10 à -12 °C.",
+    "ImageFile": "images/products/ichang-lemon.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 54.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "66d3ee17-0709-424e-bdd8-4dc6c3391b92",
+    "Name": "Citron de Meyer",
+    "Summary": "Citron doux et aromatique.",
+    "Description": "Moins rustique que les autres hybrides de cette sélection ; protection conseillée vers -5 à -6 °C.",
+    "ImageFile": "images/products/citron-de-meyer.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 34.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "11980c0f-1539-4d83-9df5-4e94e3fae452",
+    "Name": "Eremorange",
+    "Summary": "Hybride apparenté au citron caviar et à l’oranger.",
+    "Description": "Fruit acidulé ; rusticité variable selon le clone et les conditions, à confirmer.",
+    "ImageFile": "images/products/eremorange.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 59.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "1140dfed-2078-4387-81af-6442c6727b3e",
+    "Name": "Citrange Morton",
+    "Summary": "Hybride d’oranger et de poncirus.",
+    "Description": "Fruit acidulé et parfois amer, plutôt destiné à la transformation ; rusticité indicative -12 à -15 °C.",
+    "ImageFile": "images/products/citrange-morton.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "13548625-2704-4a0c-a46d-6f440959a69b",
+    "Name": "Citrangequat Thomasville",
+    "Summary": "Hybride de citrange et de kumquat.",
+    "Description": "Fruit utilisable vert comme substitut du citron vert ; rusticité indicative -10 à -12 °C.",
+    "ImageFile": "images/products/citrangequat-thomasville.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 44.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "ac03e1b1-0b1d-48c8-a249-9ba1f5625278",
+    "Name": "Yuzu",
+    "Summary": "Agrume japonais très parfumé.",
+    "Description": "Jus et zeste recherchés en cuisine ; rusticité indicative -10 à -12 °C.",
+    "ImageFile": "images/products/yuzu.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "7d7abcdf-60b3-4abf-ac2e-4cb63b399c11",
+    "Name": "Sudachi",
+    "Summary": "Petit agrume japonais acidulé.",
+    "Description": "Utilisé principalement vert pour son jus ; rusticité indicative -8 à -10 °C.",
+    "ImageFile": "images/products/sudachi.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 54.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "8a246e1e-f5b8-475c-92cd-180bfd8471a7",
+    "Name": "Kabosu",
+    "Summary": "Agrume japonais au jus aromatique.",
+    "Description": "Utilisé comme condiment ; rusticité indicative -8 à -10 °C.",
+    "ImageFile": "images/products/kabosu.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 34.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "8d9c5174-9355-49ce-902b-c0e6fbe07575",
+    "Name": "Kumquat Nagami",
+    "Summary": "Petit fruit ovale à peau comestible.",
+    "Description": "Peau douce et pulpe acidulée ; rusticité indicative -8 à -10 °C.",
+    "ImageFile": "images/products/kumquat-nagami.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 59.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "8ef3d544-1715-4a1c-89f1-f07f9d449a88",
+    "Name": "Kumquat Meiwa",
+    "Summary": "Kumquat rond à saveur douce.",
+    "Description": "Fruit consommé entier ; rusticité indicative -8 à -10 °C.",
+    "ImageFile": "images/products/kumquat-meiwa.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "10f8bf59-47ac-4ac0-b38b-ae366c210095",
+    "Name": "Poncirus trifoliata",
+    "Summary": "Agrume caduc très rustique.",
+    "Description": "Fruit amer et résineux, surtout utilisé en transformation ou comme porte-greffe ; rusticité indicative -18 à -20 °C.",
+    "ImageFile": "images/products/poncirus-trifoliata.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 44.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "d9af2226-a208-46c9-a4b7-de6f1d464c19",
+    "Name": "Poncirus Flying Dragon",
+    "Summary": "Poncirus à branches tortueuses.",
+    "Description": "Porte-greffe nanifiant et plante ornementale ; fruits peu adaptés à la consommation fraîche.",
+    "ImageFile": "images/products/poncirus-flying-dragon.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "8191cdf0-5308-47ca-ac13-7dcf66782df9",
+    "Name": "US-119",
+    "Summary": "Hybride complexe à ascendance poncirus.",
+    "Description": "Fruit de type orange ; rusticité indicative -10 à -12 °C.",
+    "ImageFile": "images/products/us-119.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 54.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "d1944d27-afa9-4695-923d-222498977b3c",
+    "Name": "Mandarine Changsha",
+    "Summary": "Mandarine rustique à pépins.",
+    "Description": "Fruit sucré à maturité ; rusticité indicative -10 à -12 °C.",
+    "ImageFile": "images/products/mandarine-changsha.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 34.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "302ba247-fcc4-40aa-a1df-c98bbd9bfa09",
+    "Name": "Ichang papeda",
+    "Summary": "Agrume botanique rustique.",
+    "Description": "Fruits très acides et riches en pépins ; rusticité indicative -12 à -15 °C.",
+    "ImageFile": "images/products/ichang-papeda.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 59.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "0aa5e549-81ae-4799-a041-ffc24453b538",
+    "Name": "Satsuma Miho",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-miho.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "541e4e3b-8387-42f5-b180-fec9915244c6",
+    "Name": "Ichang lemon Shang Yuan",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/ichang-lemon-shang-yuan.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "dc67af0f-e5c6-4d43-93ed-01b7fb9f28df",
+    "Name": "Eremorange 3",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/eremorange-3.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "c8444657-d285-4b24-bda1-4a02d09da62b",
+    "Name": "Yuzu Hana",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/yuzu-hana.jpg",
+    "Brand": {
+      "Id": "a5834e8a-cbce-4709-b578-580242bbe489",
+      "Name": "Sylvestre Agrumes"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "c9b01e6e-23aa-4c1e-897a-05fac5385856",
+    "Name": "Kumquat Marumi",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/kumquat-marumi.jpg",
+    "Brand": {
+      "Id": "429a4e90-cdd5-42b7-86b6-c8a7bd733d6d",
+      "Name": "À l’Ombre des Figuiers"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "1aa0f35d-0261-447c-bf7a-c89bdd40d9b2",
+    "Name": "Citrange Carrizo",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrange-carrizo.jpg",
+    "Brand": {
+      "Id": "16fb9c4d-43d9-4754-bd62-97f3f36e08c1",
+      "Name": "Agrumes de Provence"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "7e11622c-d20b-4d78-8045-f691cd157ce5",
+    "Name": "Pomelo Bloomsweet",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/pomelo-bloomsweet.jpg",
+    "Brand": {
+      "Id": "006e84e0-dd5b-407a-abaa-93b38616a19b",
+      "Name": "Greffeur d’Agrumes"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "c4462216-2b77-4451-bd29-410e4fbe1e4b",
+    "Name": "Papeda de Khasi",
+    "Summary": "Papeda ou agrume apparenté de collection ; rusticité variable selon espèce.",
+    "Description": "Papeda ou agrume apparenté de collection ; rusticité variable selon espèce. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/papeda-de-khasi.jpg",
+    "Brand": {
+      "Id": "6b0b0709-9432-4893-a055-e55feafb571f",
+      "Name": "Pépinière du Bosc"
+    },
+    "Type": {
+      "Id": "1d985f2e-8bed-46a3-8c2f-2683fd004db3",
+      "Name": "Papeda et hybrides"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "6d433c19-5200-44d4-a11b-cfce1aae3dc6",
+    "Name": "Bigarade commune",
+    "Summary": "Agrume amer utilisé notamment en confiserie et marmelade.",
+    "Description": "Agrume amer utilisé notamment en confiserie et marmelade. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/bigarade-commune.jpg",
+    "Brand": {
+      "Id": "f0d270df-1f82-4f80-a1ca-53e3428f9672",
+      "Name": "Pépinière Mayolle"
+    },
+    "Type": {
+      "Id": "51fe63c0-9519-4eb0-bf3c-d522b37d25d8",
+      "Name": "Bigaradier et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "0b99b306-1051-4863-b550-8d4a8eca2378",
+    "Name": "Eremocitrus glauca",
+    "Summary": "Agrume australien ou apparenté ; protection contre les gels importants recommandée.",
+    "Description": "Agrume australien ou apparenté ; protection contre les gels importants recommandée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/eremocitrus-glauca.jpg",
+    "Brand": {
+      "Id": "62f87b6e-507c-4a3a-b607-64025296efb4",
+      "Name": "Végétal 85"
+    },
+    "Type": {
+      "Id": "d8692244-85e5-4fb5-a8fc-b344ba8e9f82",
+      "Name": "Agrumes australiens"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "525526db-c7f8-4bf3-a502-aaef692552cb",
+    "Name": "Tangor Kiyomi",
+    "Summary": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire.",
+    "Description": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/tangor-kiyomi.jpg",
+    "Brand": {
+      "Id": "4eaf1213-b570-4014-9153-2527d2babbce",
+      "Name": "L’Arche du Livradois"
+    },
+    "Type": {
+      "Id": "ef886f17-10af-468e-a845-3d33dca68943",
+      "Name": "Tangor et tangelo"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "98466967-3ce6-4ac8-a8d7-095568c6bed4",
+    "Name": "Satsuma Iwasaki",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-iwasaki.jpg",
+    "Brand": {
+      "Id": "5b889bff-b4df-4c07-b56c-b0868530f319",
+      "Name": "Michel Dufau"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "1079afad-c634-4af4-bf3c-5c04bacb0e33",
+    "Name": "Citron Sotchi",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citron-sotchi.jpg",
+    "Brand": {
+      "Id": "3b92d606-3ee5-43ac-9b4b-cb20b6d8bb5f",
+      "Name": "Anjou Citrus"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "f0aa6e20-df29-4eb8-87f2-847b07e4f26d",
+    "Name": "Citrangeremo",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrangeremo.jpg",
+    "Brand": {
+      "Id": "c987989e-9f43-411a-ad99-d74c0f9c053e",
+      "Name": "Agrumiverse"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "dbf6e5b5-07e3-4c91-b36e-abbb929e4d59",
+    "Name": "Yuzu Kito",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/yuzu-kito.jpg",
+    "Brand": {
+      "Id": "4eb3d523-3898-4003-a10a-371f73589e92",
+      "Name": "Mes Agrumes Pas Frileux"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "b465105e-30ea-48a3-9401-af7f8bcf46cf",
+    "Name": "Kumquat Fukushu",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/kumquat-fukushu.jpg",
+    "Brand": {
+      "Id": "f9b8a17c-7139-446b-8e28-ba37b0e9d5a2",
+      "Name": "Aouravaloù - Agrumes en Bretagne"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "30f8d861-15e5-4788-bdfd-a1ef67fca5fa",
+    "Name": "Citrange Troyer",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrange-troyer.jpg",
+    "Brand": {
+      "Id": "c3ff93cf-39b0-4804-aa13-2dff6eda6969",
+      "Name": "Agrumes de Bretagne"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "7e4d9727-0112-43fc-a0d3-0106f966d94c",
+    "Name": "Pomelo Enzo",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/pomelo-enzo.jpg",
+    "Brand": {
+      "Id": "d9b741df-5762-42c8-a524-8be94e20aa48",
+      "Name": "Pépinière Méristèmes"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "efcac6d2-dd80-4c3a-b967-39ae54c45ed0",
+    "Name": "Citrus taiwanica Nansho Daidai",
+    "Summary": "Papeda ou agrume apparenté de collection ; rusticité variable selon espèce.",
+    "Description": "Papeda ou agrume apparenté de collection ; rusticité variable selon espèce. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrus-taiwanica-nansho-daidai.jpg",
+    "Brand": {
+      "Id": "ed481ff3-5807-4c34-b060-0090842c7ce3",
+      "Name": "Micro Citrus"
+    },
+    "Type": {
+      "Id": "1d985f2e-8bed-46a3-8c2f-2683fd004db3",
+      "Name": "Papeda et hybrides"
+    },
+    "Price": 55,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "bc4913fc-b7f8-4596-95b1-13fa6407019b",
+    "Name": "Bigarade Bouquet de Fleurs",
+    "Summary": "Agrume amer utilisé notamment en confiserie et marmelade.",
+    "Description": "Agrume amer utilisé notamment en confiserie et marmelade. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/bigarade-bouquet-de-fleurs.jpg",
+    "Brand": {
+      "Id": "99340f25-d93e-431b-a50c-7b227b23e7ee",
+      "Name": "Les Agrumes du Laaps"
+    },
+    "Type": {
+      "Id": "51fe63c0-9519-4eb0-bf3c-d522b37d25d8",
+      "Name": "Bigaradier et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "542332ed-3ee3-4ba5-a038-e8656e684303",
+    "Name": "Microcitrus australasica",
+    "Summary": "Agrume australien ou apparenté ; protection contre les gels importants recommandée.",
+    "Description": "Agrume australien ou apparenté ; protection contre les gels importants recommandée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/microcitrus-australasica.jpg",
+    "Brand": {
+      "Id": "5c5bb40e-bea6-4bea-96d2-31ff7520f58a",
+      "Name": "Zeste & Compagnie"
+    },
+    "Type": {
+      "Id": "d8692244-85e5-4fb5-a8fc-b344ba8e9f82",
+      "Name": "Agrumes australiens"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "0a5e6668-11ac-4389-9c52-88936c10ffa6",
+    "Name": "Tangor Murcott",
+    "Summary": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire.",
+    "Description": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/tangor-murcott.jpg",
+    "Brand": {
+      "Id": "bfb2098b-0a94-4531-a719-82bc3c709196",
+      "Name": "L’Agrumier"
+    },
+    "Type": {
+      "Id": "ef886f17-10af-468e-a845-3d33dca68943",
+      "Name": "Tangor et tangelo"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "960244de-b346-4923-8f9c-424d97727838",
+    "Name": "Satsuma Kawano Wase",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-kawano-wase.jpg",
+    "Brand": {
+      "Id": "98dda947-db9b-4af5-8f87-fbb8b4c67db1",
+      "Name": "Le Beau Zeste"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "504cf14a-dd47-4503-acbc-b1b6be3e7e46",
+    "Name": "Citron Yuzu x citron",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citron-yuzu-x-citron.jpg",
+    "Brand": {
+      "Id": "54a7c4b0-6f17-4c52-8ff6-0ff9f044e52a",
+      "Name": "Pépinière Sebtan"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "050b40d4-18a3-439c-b976-4d24a617b8fe",
+    "Name": "Orange Navelina",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-navelina.jpg",
+    "Brand": {
+      "Id": "ebf75c7d-341c-4376-8b7c-52c3421bc106",
+      "Name": "Pépinière Med"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "278e6650-72ca-4b6b-a863-918c473ecb6c",
+    "Name": "Yuzu Tada Nishiki",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/yuzu-tada-nishiki.jpg",
+    "Brand": {
+      "Id": "15f0a51e-f54d-4205-868e-fa84b61741ca",
+      "Name": "Mesfruitiers"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "9e87f176-9b4c-4760-be74-2696ccf76a4c",
+    "Name": "Kumquat Nordmann Seedless",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/kumquat-nordmann-seedless.jpg",
+    "Brand": {
+      "Id": "f7e76224-8c0c-4bee-95ff-8da338e1cdc5",
+      "Name": "Pépinière des Saints Tropiques"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "199d6a7f-975d-4023-8efc-09fcac9cce29",
+    "Name": "Citrange Rusk",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrange-rusk.jpg",
+    "Brand": {
+      "Id": "f16a6492-59ae-4864-8281-05013030ed5e",
+      "Name": "La Pépinière Comestible"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "2c318597-bded-4e6c-ac2d-f560e729a8ec",
+    "Name": "Pomelo Duncan",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/pomelo-duncan.jpg",
+    "Brand": {
+      "Id": "a7a79395-1ccb-4ed9-ba14-f5cb6c952ad5",
+      "Name": "Pépinière de la Gartempe"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "c66b6f29-deb3-4e3a-8bf4-3d34c4f5f0dd",
+    "Name": "Citrus macroptera",
+    "Summary": "Papeda ou agrume apparenté de collection ; rusticité variable selon espèce.",
+    "Description": "Papeda ou agrume apparenté de collection ; rusticité variable selon espèce. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrus-macroptera.jpg",
+    "Brand": {
+      "Id": "2516feac-39fc-4cc6-b490-bbca004cdd23",
+      "Name": "Pépinière Greffes et graines"
+    },
+    "Type": {
+      "Id": "1d985f2e-8bed-46a3-8c2f-2683fd004db3",
+      "Name": "Papeda et hybrides"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "3750515b-00ee-42f9-8255-5c91d4a57061",
+    "Name": "Bigarade Chinotto",
+    "Summary": "Agrume amer utilisé notamment en confiserie et marmelade.",
+    "Description": "Agrume amer utilisé notamment en confiserie et marmelade. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/bigarade-chinotto.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "51fe63c0-9519-4eb0-bf3c-d522b37d25d8",
+      "Name": "Bigaradier et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "18b529f4-99ea-4351-97d4-dbeeccb0de72",
+    "Name": "Citron caviar Tasty Green",
+    "Summary": "Agrume australien ou apparenté ; protection contre les gels importants recommandée.",
+    "Description": "Agrume australien ou apparenté ; protection contre les gels importants recommandée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citron-caviar-tasty-green.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "d8692244-85e5-4fb5-a8fc-b344ba8e9f82",
+      "Name": "Agrumes australiens"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "f065e2d9-ec25-49fd-8d67-f6b0f13fc1e5",
+    "Name": "Tangelo Mapo",
+    "Summary": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire.",
+    "Description": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/tangelo-mapo.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "ef886f17-10af-468e-a845-3d33dca68943",
+      "Name": "Tangor et tangelo"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "758161bf-e326-4b41-a3f4-079d3d8dbae4",
+    "Name": "Satsuma Kelasurskyj",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-kelasurskyj.jpg",
+    "Brand": {
+      "Id": "a5834e8a-cbce-4709-b578-580242bbe489",
+      "Name": "Sylvestre Agrumes"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "28458304-4000-4574-aeb8-e002a9047c57",
+    "Name": "Citron de Meyer amélioré",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citron-de-meyer-ameliore.jpg",
+    "Brand": {
+      "Id": "429a4e90-cdd5-42b7-86b6-c8a7bd733d6d",
+      "Name": "À l’Ombre des Figuiers"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "727fa9dd-0b6a-4d48-bfe9-96f070f1b24f",
+    "Name": "Orange Newhall",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-newhall.jpg",
+    "Brand": {
+      "Id": "16fb9c4d-43d9-4754-bd62-97f3f36e08c1",
+      "Name": "Agrumes de Provence"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "9710d899-4e8a-42d5-a710-d8969a01a327",
+    "Name": "Yuzu Shishi",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/yuzu-shishi.jpg",
+    "Brand": {
+      "Id": "006e84e0-dd5b-407a-abaa-93b38616a19b",
+      "Name": "Greffeur d’Agrumes"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 55,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "2163e050-606d-456d-b8fc-53c4b519fad9",
+    "Name": "Kumquat Centennial Variegated",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/kumquat-centennial-variegated.jpg",
+    "Brand": {
+      "Id": "6b0b0709-9432-4893-a055-e55feafb571f",
+      "Name": "Pépinière du Bosc"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "14a31c6b-53b6-4ab4-89de-815fd062fb83",
+    "Name": "Citrange C-35",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrange-c-35.jpg",
+    "Brand": {
+      "Id": "f0d270df-1f82-4f80-a1ca-53e3428f9672",
+      "Name": "Pépinière Mayolle"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "d654aeed-ffb7-4ca6-889e-708fb293b6a4",
+    "Name": "Pomelo Welker",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/pomelo-welker.jpg",
+    "Brand": {
+      "Id": "62f87b6e-507c-4a3a-b607-64025296efb4",
+      "Name": "Végétal 85"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "b8cbfa50-e363-4f72-949a-49e7bf2e8ff6",
+    "Name": "Citrus micrantha",
+    "Summary": "Papeda ou agrume apparenté de collection ; rusticité variable selon espèce.",
+    "Description": "Papeda ou agrume apparenté de collection ; rusticité variable selon espèce. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrus-micrantha.jpg",
+    "Brand": {
+      "Id": "4eaf1213-b570-4014-9153-2527d2babbce",
+      "Name": "L’Arche du Livradois"
+    },
+    "Type": {
+      "Id": "1d985f2e-8bed-46a3-8c2f-2683fd004db3",
+      "Name": "Papeda et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "24134f6e-772a-4f33-ae53-ecb876c5f9e4",
+    "Name": "Bigarade Foliis Variegatis",
+    "Summary": "Agrume amer utilisé notamment en confiserie et marmelade.",
+    "Description": "Agrume amer utilisé notamment en confiserie et marmelade. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/bigarade-foliis-variegatis.jpg",
+    "Brand": {
+      "Id": "5b889bff-b4df-4c07-b56c-b0868530f319",
+      "Name": "Michel Dufau"
+    },
+    "Type": {
+      "Id": "51fe63c0-9519-4eb0-bf3c-d522b37d25d8",
+      "Name": "Bigaradier et hybrides"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "01e98f97-e2d4-427f-af80-d830f3588083",
+    "Name": "Citron caviar Lune",
+    "Summary": "Agrume australien ou apparenté ; protection contre les gels importants recommandée.",
+    "Description": "Agrume australien ou apparenté ; protection contre les gels importants recommandée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citron-caviar-lune.jpg",
+    "Brand": {
+      "Id": "3b92d606-3ee5-43ac-9b4b-cb20b6d8bb5f",
+      "Name": "Anjou Citrus"
+    },
+    "Type": {
+      "Id": "d8692244-85e5-4fb5-a8fc-b344ba8e9f82",
+      "Name": "Agrumes australiens"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "77b77f81-4b9a-48cc-beca-b5320209cf46",
+    "Name": "Tangelo Minneola",
+    "Summary": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire.",
+    "Description": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/tangelo-minneola.jpg",
+    "Brand": {
+      "Id": "c987989e-9f43-411a-ad99-d74c0f9c053e",
+      "Name": "Agrumiverse"
+    },
+    "Type": {
+      "Id": "ef886f17-10af-468e-a845-3d33dca68943",
+      "Name": "Tangor et tangelo"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "d26ff222-5382-4935-b676-fce27f94d363",
+    "Name": "Satsuma Aoshima",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-aoshima.jpg",
+    "Brand": {
+      "Id": "4eb3d523-3898-4003-a10a-371f73589e92",
+      "Name": "Mes Agrumes Pas Frileux"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "01ec1a98-0836-4248-b47f-8aaac3fcdeb2",
+    "Name": "Ichangquat 11C",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/ichangquat-11c.jpg",
+    "Brand": {
+      "Id": "f9b8a17c-7139-446b-8e28-ba37b0e9d5a2",
+      "Name": "Aouravaloù - Agrumes en Bretagne"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "7979e72f-f941-46e8-bb10-45528f22288e",
+    "Name": "Orange Washington Navel",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-washington-navel.jpg",
+    "Brand": {
+      "Id": "c3ff93cf-39b0-4804-aa13-2dff6eda6969",
+      "Name": "Agrumes de Bretagne"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "6f373ba2-306b-4b32-b884-da88278616d7",
+    "Name": "Yuzu x Satsuma",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/yuzu-x-satsuma.jpg",
+    "Brand": {
+      "Id": "d9b741df-5762-42c8-a524-8be94e20aa48",
+      "Name": "Pépinière Méristèmes"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "4445498f-08c4-4eb3-ae83-86d0c8998a63",
+    "Name": "Calamondin",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/calamondin.jpg",
+    "Brand": {
+      "Id": "ed481ff3-5807-4c34-b060-0090842c7ce3",
+      "Name": "Micro Citrus"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "f5d8a47f-8924-4fbd-8eee-ba36bcb8a485",
+    "Name": "Citrange Benton",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrange-benton.jpg",
+    "Brand": {
+      "Id": "99340f25-d93e-431b-a50c-7b227b23e7ee",
+      "Name": "Les Agrumes du Laaps"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "6f83e4e1-1aab-42f6-84e8-b11b0d363f09",
+    "Name": "Pomelo Hassaku",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/pomelo-hassaku.jpg",
+    "Brand": {
+      "Id": "5c5bb40e-bea6-4bea-96d2-31ff7520f58a",
+      "Name": "Zeste & Compagnie"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "f1b8b991-57ce-4574-8344-1beb6874d18e",
+    "Name": "Tangelo Pearl",
+    "Summary": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire.",
+    "Description": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/tangelo-pearl.jpg",
+    "Brand": {
+      "Id": "bfb2098b-0a94-4531-a719-82bc3c709196",
+      "Name": "L’Agrumier"
+    },
+    "Type": {
+      "Id": "ef886f17-10af-468e-a845-3d33dca68943",
+      "Name": "Tangor et tangelo"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "54c466e3-206b-4479-a719-611350cf31a0",
+    "Name": "Satsuma Saigon",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-saigon.jpg",
+    "Brand": {
+      "Id": "98dda947-db9b-4af5-8f87-fbb8b4c67db1",
+      "Name": "Le Beau Zeste"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 55,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "a093a2ac-0e2a-44c7-93bf-e23217a93eff",
+    "Name": "Karna Khatta",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/karna-khatta.jpg",
+    "Brand": {
+      "Id": "54a7c4b0-6f17-4c52-8ff6-0ff9f044e52a",
+      "Name": "Pépinière Sebtan"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "f9720fb4-7464-4df1-ba55-abc02fbce572",
+    "Name": "Orange Hamlin",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-hamlin.jpg",
+    "Brand": {
+      "Id": "ebf75c7d-341c-4376-8b7c-52c3421bc106",
+      "Name": "Pépinière Med"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "aadc8047-cd44-419f-836f-0684e3f3d932",
+    "Name": "Yuzu x Kumquat",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/yuzu-x-kumquat.jpg",
+    "Brand": {
+      "Id": "15f0a51e-f54d-4205-868e-fa84b61741ca",
+      "Name": "Mesfruitiers"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "d380441e-714d-4dea-9a5f-23a2a9cf2a60",
+    "Name": "Faustrimedin",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/faustrimedin.jpg",
+    "Brand": {
+      "Id": "f7e76224-8c0c-4bee-95ff-8da338e1cdc5",
+      "Name": "Pépinière des Saints Tropiques"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "ed072451-1428-4eae-a098-e4a7ddb4ddd6",
+    "Name": "Citrumelo Swingle",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrumelo-swingle.jpg",
+    "Brand": {
+      "Id": "f16a6492-59ae-4864-8281-05013030ed5e",
+      "Name": "La Pépinière Comestible"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "149d7b16-1608-4449-bb2e-5d62b3c69c49",
+    "Name": "Pomelo Japan hybride 232",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/pomelo-japan-hybride-232.jpg",
+    "Brand": {
+      "Id": "a7a79395-1ccb-4ed9-ba14-f5cb6c952ad5",
+      "Name": "Pépinière de la Gartempe"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "692839e5-40fa-4450-86b6-218413e0389f",
+    "Name": "Shiranui",
+    "Summary": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire.",
+    "Description": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/shiranui.jpg",
+    "Brand": {
+      "Id": "2516feac-39fc-4cc6-b490-bbca004cdd23",
+      "Name": "Pépinière Greffes et graines"
+    },
+    "Type": {
+      "Id": "ef886f17-10af-468e-a845-3d33dca68943",
+      "Name": "Tangor et tangelo"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "b6526a10-4023-4d22-8dfe-b4c93fe70016",
+    "Name": "Satsuma Hashimoto",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-hashimoto.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "47c1f6a1-7bca-4852-9328-6f7306f9f801",
+    "Name": "Elisa Shangyuan x Moî",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/elisa-shangyuan-x-moi.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "1cb6503e-f261-478c-8455-b45b30060aac",
+    "Name": "Orange Salustiana",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-salustiana.jpg",
+    "Brand": {
+      "Id": "b59ca4cc-ca40-4aab-b176-a3f4c54f2155",
+      "Name": "Pépinière de Quissac"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "3bb83320-a39e-4679-a278-4d3432085055",
+    "Name": "Yuko",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/yuko.jpg",
+    "Brand": {
+      "Id": "a5834e8a-cbce-4709-b578-580242bbe489",
+      "Name": "Sylvestre Agrumes"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 55,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "15e7c774-3013-4aee-9965-d3427e09c03a",
+    "Name": "Limequat Eustis",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/limequat-eustis.jpg",
+    "Brand": {
+      "Id": "429a4e90-cdd5-42b7-86b6-c8a7bd733d6d",
+      "Name": "À l’Ombre des Figuiers"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "8ee9e243-8711-4404-a782-c03f9f8096ee",
+    "Name": "Citrumelo Dunstan",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrumelo-dunstan.jpg",
+    "Brand": {
+      "Id": "16fb9c4d-43d9-4754-bd62-97f3f36e08c1",
+      "Name": "Agrumes de Provence"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "09534149-81be-4041-9b78-ac3705dca371",
+    "Name": "Pomelo Oroblanco",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/pomelo-oroblanco.jpg",
+    "Brand": {
+      "Id": "006e84e0-dd5b-407a-abaa-93b38616a19b",
+      "Name": "Greffeur d’Agrumes"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "66418979-ca2b-46cc-9e9a-69bf51dc5877",
+    "Name": "Haruka",
+    "Summary": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire.",
+    "Description": "Hybride de mandarine de collection ; rusticité variable, protection hivernale souvent nécessaire. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/haruka.jpg",
+    "Brand": {
+      "Id": "6b0b0709-9432-4893-a055-e55feafb571f",
+      "Name": "Pépinière du Bosc"
+    },
+    "Type": {
+      "Id": "ef886f17-10af-468e-a845-3d33dca68943",
+      "Name": "Tangor et tangelo"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "39d9e06a-9c00-410d-8e3a-31c5b609f565",
+    "Name": "Satsuma Ueno",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-ueno.jpg",
+    "Brand": {
+      "Id": "f0d270df-1f82-4f80-a1ca-53e3428f9672",
+      "Name": "Pépinière Mayolle"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "0a1aaa95-1502-4e38-86bd-53353441385e",
+    "Name": "Lime de Rangpur",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/lime-de-rangpur.jpg",
+    "Brand": {
+      "Id": "62f87b6e-507c-4a3a-b607-64025296efb4",
+      "Name": "Végétal 85"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "555f98bf-b735-4f9b-86ac-e9d6bf656aec",
+    "Name": "Orange Cara Cara",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-cara-cara.jpg",
+    "Brand": {
+      "Id": "4eaf1213-b570-4014-9153-2527d2babbce",
+      "Name": "L’Arche du Livradois"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 25,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "d49050a3-5ca2-4771-8591-8adeb70b8181",
+    "Name": "Jabara",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/jabara.jpg",
+    "Brand": {
+      "Id": "5b889bff-b4df-4c07-b56c-b0868530f319",
+      "Name": "Michel Dufau"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "38c722b8-5f3a-44cc-9d43-5665594b8489",
+    "Name": "Limequat Tavares",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/limequat-tavares.jpg",
+    "Brand": {
+      "Id": "3b92d606-3ee5-43ac-9b4b-cb20b6d8bb5f",
+      "Name": "Anjou Citrus"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "8a72a3b9-44da-4ab6-b540-5fe337b6de9e",
+    "Name": "Citrumelo 4475",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrumelo-4475.jpg",
+    "Brand": {
+      "Id": "c987989e-9f43-411a-ad99-d74c0f9c053e",
+      "Name": "Agrumiverse"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "eb0f5bae-93c1-4918-9fd0-5ee0fc523f0f",
+    "Name": "Asahikan",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/asahikan.jpg",
+    "Brand": {
+      "Id": "4eb3d523-3898-4003-a10a-371f73589e92",
+      "Name": "Mes Agrumes Pas Frileux"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 29.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "ac203216-fdac-4f96-8c2d-4645415724a3",
+    "Name": "Satsuma Sugiyama",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-sugiyama.jpg",
+    "Brand": {
+      "Id": "f9b8a17c-7139-446b-8e28-ba37b0e9d5a2",
+      "Name": "Aouravaloù - Agrumes en Bretagne"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "f4753b30-e7bf-4f08-897e-a5b2cf7295e9",
+    "Name": "Citron Ponderosa",
+    "Summary": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter.",
+    "Description": "Agrume acidulé destiné notamment aux usages culinaires ; protection hivernale à adapter. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citron-ponderosa.jpg",
+    "Brand": {
+      "Id": "c3ff93cf-39b0-4804-aa13-2dff6eda6969",
+      "Name": "Agrumes de Bretagne"
+    },
+    "Type": {
+      "Id": "1ae2a574-836e-40ab-8057-91955602f42f",
+      "Name": "Citronnier et hybrides"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "1fac17cd-e528-4b3f-95e8-5afe2ca51f45",
+    "Name": "Orange Tarocco",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-tarocco.jpg",
+    "Brand": {
+      "Id": "d9b741df-5762-42c8-a524-8be94e20aa48",
+      "Name": "Pépinière Méristèmes"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "d8bdc120-8bff-475f-b152-61240f72a558",
+    "Name": "Daïdaï",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/daidai.jpg",
+    "Brand": {
+      "Id": "ed481ff3-5807-4c34-b060-0090842c7ce3",
+      "Name": "Micro Citrus"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 55,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "273aaebb-3009-4be7-bd04-ece97e0d40b1",
+    "Name": "Limequat Lakeland",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/limequat-lakeland.jpg",
+    "Brand": {
+      "Id": "99340f25-d93e-431b-a50c-7b227b23e7ee",
+      "Name": "Les Agrumes du Laaps"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "ba39f517-35d8-4fa3-8bcb-edd455c49f39",
+    "Name": "Citrandarin US-942",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrandarin-us-942.jpg",
+    "Brand": {
+      "Id": "5c5bb40e-bea6-4bea-96d2-31ff7520f58a",
+      "Name": "Zeste & Compagnie"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 55,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "0c232502-a903-4dca-a481-fc7958184d3c",
+    "Name": "Amanatsu",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/amanatsu.jpg",
+    "Brand": {
+      "Id": "bfb2098b-0a94-4531-a719-82bc3c709196",
+      "Name": "L’Agrumier"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "4294baf3-1dd0-46cd-914a-722019d5db21",
+    "Name": "Satsuma Wase",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-wase.jpg",
+    "Brand": {
+      "Id": "98dda947-db9b-4af5-8f87-fbb8b4c67db1",
+      "Name": "Le Beau Zeste"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "08ee606a-a093-47cf-8dd6-c3eef0bda9ea",
+    "Name": "Orange Moro",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-moro.jpg",
+    "Brand": {
+      "Id": "54a7c4b0-6f17-4c52-8ff6-0ff9f044e52a",
+      "Name": "Pépinière Sebtan"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "0c7b0343-ca4b-4500-b8fb-cbd2ae9f11c0",
+    "Name": "Hanayu",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/hanayu.jpg",
+    "Brand": {
+      "Id": "ebf75c7d-341c-4376-8b7c-52c3421bc106",
+      "Name": "Pépinière Med"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "045e0f6f-f03e-4401-a044-e0f2110e9984",
+    "Name": "Orangequat Nippon",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orangequat-nippon.jpg",
+    "Brand": {
+      "Id": "15f0a51e-f54d-4205-868e-fa84b61741ca",
+      "Name": "Mesfruitiers"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 39.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "67c08ff0-3d0b-4c3f-b1ab-e8e65f0236ad",
+    "Name": "Citrandarin US-812",
+    "Summary": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère.",
+    "Description": "Hybride de poncirus ou porte-greffe de collection ; qualité gustative variable, parfois très amère. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/citrandarin-us-812.jpg",
+    "Brand": {
+      "Id": "f7e76224-8c0c-4bee-95ff-8da338e1cdc5",
+      "Name": "Pépinière des Saints Tropiques"
+    },
+    "Type": {
+      "Id": "7dc4f8b6-ea05-4b44-857b-afb043d16ca6",
+      "Name": "Poncirus et hybrides"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "a18ea85b-5481-4b92-8a3d-303675a274b0",
+    "Name": "Huyou",
+    "Summary": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement.",
+    "Description": "Agrume de type pomelo ou apparenté ; maturité et rusticité à confirmer localement. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/huyou.jpg",
+    "Brand": {
+      "Id": "f16a6492-59ae-4864-8281-05013030ed5e",
+      "Name": "La Pépinière Comestible"
+    },
+    "Type": {
+      "Id": "c194c01e-7657-454b-8496-1bc8b8c53727",
+      "Name": "Pomelo et pamplemoussier"
+    },
+    "Price": 49.9,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "1c028b4d-7c2e-4720-af40-3074d80814c6",
+    "Name": "Satsuma Seto",
+    "Summary": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar.",
+    "Description": "Mandarinier de collection ; maturité et résistance au gel variables selon le cultivar. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/satsuma-seto.jpg",
+    "Brand": {
+      "Id": "a7a79395-1ccb-4ed9-ba14-f5cb6c952ad5",
+      "Name": "Pépinière de la Gartempe"
+    },
+    "Type": {
+      "Id": "196b8487-0b1a-484f-bd3d-36735faaa723",
+      "Name": "Mandarinier"
+    },
+    "Price": 45,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "4b65acee-41ac-40dc-85cb-33a74d54cc26",
+    "Name": "Orange Sanguinelli",
+    "Summary": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués.",
+    "Description": "Agrume de type orange ou hybride ; les oranges douces classiques restent sensibles aux gels marqués. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/orange-sanguinelli.jpg",
+    "Brand": {
+      "Id": "2516feac-39fc-4cc6-b490-bbca004cdd23",
+      "Name": "Pépinière Greffes et graines"
+    },
+    "Type": {
+      "Id": "f6635d41-a672-40c6-8bb0-8a3aaf5c7fd6",
+      "Name": "Oranger et hybrides"
+    },
+    "Price": 38,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "86f5c9ac-f4f7-48e1-b12c-f090851520f7",
+    "Name": "Kizu",
+    "Summary": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus.",
+    "Description": "Agrume aromatique japonais ou apparenté ; intéressant pour le zeste et le jus. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/kizu.jpg",
+    "Brand": {
+      "Id": "e3c4ee85-9a7a-4c93-a1fb-402ddfb12205",
+      "Name": "La Maison du Bananier"
+    },
+    "Type": {
+      "Id": "53b8d266-848b-4828-bd2d-5a471410e1fc",
+      "Name": "Yuzu et apparentés"
+    },
+    "Price": 35,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  },
+  {
+    "Id": "fce0cddd-0bbd-4106-b2a6-3ed5fba9766a",
+    "Name": "Sunquat",
+    "Summary": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée.",
+    "Description": "Petit agrume ou hybride de collection ; la résistance des fruits au gel est limitée. Donnée de démonstration : association commerciale et prix non vérifiés.",
+    "ImageFile": "images/products/sunquat.jpg",
+    "Brand": {
+      "Id": "274b110c-402b-4d4c-a907-6d1a44b3702b",
+      "Name": "Pépinières Vessières"
+    },
+    "Type": {
+      "Id": "232216d3-7891-44a9-ae40-ea8964833666",
+      "Name": "Kumquat et hybrides"
+    },
+    "Price": 55,
+    "CreatedDate": "2026-12-03T00:00:00+00:00"
+  }
+]
