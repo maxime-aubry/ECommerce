@@ -109,30 +109,5 @@ namespace Catalog.Application.Mappers
                 DateTimeOffset.UtcNow
             );
         }
-
-        public static CreateProductCommand ToCommand(this CreateProductDto dto)
-            => new CreateProductCommand
-            {
-                Name = dto.Name,
-                Summary = dto.Summary,
-                Description = dto.Description,
-                ImageFile = dto.ImageFile,
-                BrandId = dto.BrandId,
-                TypeId = dto.TypeId,
-                Price = dto.Price,
-            };
-
-        public static UpdateProductCommand ToCommand(this UpdateProductDto dto, Guid id)
-            => new UpdateProductCommand
-            {
-                Id = id,
-                Name = dto.Name,
-                Summary = dto.Summary,
-                Description = dto.Description,
-                ImageFile = dto.ImageFile,
-                BrandId = dto.BrandId,
-                TypeId = dto.TypeId,
-                Price = dto.Price,
-            };
     }
 }

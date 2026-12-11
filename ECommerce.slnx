@@ -1,5 +1,11 @@
 <Solution>
   <Folder Name="/Services/" />
+  <Folder Name="/Services/Basket/">
+    <Project Path="Services/Basket/Basket.API/Basket.API.csproj" Id="bfb6d9d9-4b5c-4d6f-98b9-41e39ba06bbb" />
+    <Project Path="Services/Basket/Basket.Application/Basket.Application.csproj" Id="6afa5bf2-6db0-4df9-872d-a196db038b55" />
+    <Project Path="Services/Basket/Basket.Core/Basket.Core.csproj" Id="d43fea7c-d013-4623-a4a6-eecf69b9ff75" />
+    <Project Path="Services/Basket/Basket.Infrastructure/Basket.Infrastructure.csproj" Id="11098128-8706-43c4-8dec-63b119a7efb4" />
+  </Folder>
   <Folder Name="/Services/Catalog/">
     <Project Path="Services/Catalog/Catalog.API/Catalog.API.csproj" Id="3c4d69eb-314a-4558-b012-826e49f3c778" />
     <Project Path="Services/Catalog/Catalog.Application/Catalog.Application.csproj" Id="49925bdd-e15f-4af8-8f47-3e999be5cff2" />

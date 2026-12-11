@@ -1,6 +1,7 @@
 ﻿namespace Catalog.Application.DTOs
 {
-    public record ProductDto(
+    public record ProductDto
+    (
         Guid Id,
         string Name,
         string Summary,
@@ -10,5 +11,5 @@
         TypeDto Type,
         decimal Price,
         DateTimeOffset CreatedDate
-        );
+    );
 }

@@ -2,6 +2,6 @@ namespace Catalog.API.Requests
 {
     public record DeleteProductRequest
     {
-        public required Guid Id { get; set; }
+        public required Guid ProductId { get; set; }
     }
 }
