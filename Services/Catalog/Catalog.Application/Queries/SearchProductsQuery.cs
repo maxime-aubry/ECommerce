@@ -4,7 +4,5 @@ using MediatR;
 
 namespace Catalog.Application.Queries
 {
-    public record SearchProductsQuery(CatalogSpecParams CatalogSpecParams) : IRequest<Pagination<ProductResponse>>
-    {
-    }
+    public record SearchProductsQuery(CatalogSpecParams CatalogSpecParams) : IRequest<Pagination<ProductResponse>>;
 }

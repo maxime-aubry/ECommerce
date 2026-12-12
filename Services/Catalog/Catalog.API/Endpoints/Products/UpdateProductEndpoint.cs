@@ -1,6 +1,6 @@
-﻿using Catalog.API.Requests;
+﻿using Catalog.API.Mappers;
+using Catalog.API.Requests;
 using Catalog.Application.Commands;
-using Catalog.Application.Mappers;
 using FastEndpoints;
 using MediatR;
 
@@ -28,7 +28,7 @@ namespace Catalog.API.Endpoints.Products
 
         public override async Task HandleAsync(UpdateProductRequest request, CancellationToken cancellationToken)
         {
-            UpdateProductCommand command = request.Product.ToCommand(request.Id);
+            UpdateProductCommand command = EndpointMapper.ToUpdateProductCommand(request);
             bool response = await _mediator.Send(command, cancellationToken);
 
             if (!response)

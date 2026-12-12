@@ -11,14 +11,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="Endpoints\Products\GetProductByBrandNameEndpoint.GetProductByBrandNameRequest.cs" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <None Include="Endpoints\Products\GetProductsByBrandNameEndpoint.GetProductByBrandNameRequest.cs" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="FastEndpoints" Version="9.0.0" />
     <PackageReference Include="FastEndpoints.Swagger" Version="9.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />

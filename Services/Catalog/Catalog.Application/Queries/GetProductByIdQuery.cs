@@ -3,7 +3,5 @@ using MediatR;
 
 namespace Catalog.Application.Queries
 {
-    public record GetProductByIdQuery(Guid Id) : IRequest<ProductResponse>
-    {
-    }
+    public record GetProductByIdQuery(Guid Id) : IRequest<ProductResponse>;
 }

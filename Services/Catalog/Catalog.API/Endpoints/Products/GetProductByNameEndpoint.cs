@@ -1,4 +1,5 @@
-﻿using Catalog.API.Requests;
+﻿using Catalog.API.Mappers;
+using Catalog.API.Requests;
 using Catalog.Application.DTOs;
 using Catalog.Application.Mappers;
 using Catalog.Application.Queries;
@@ -34,7 +35,7 @@ namespace Catalog.API.Endpoints.Products
 
         public override async Task HandleAsync(GetProductByNameRequest request, CancellationToken cancellationToken)
         {
-            GetProductsByNameQuery query = new GetProductsByNameQuery(request.ProductName);
+            GetProductsByNameQuery query = EndpointMapper.ToGetProductByNameQuery(request);
             IList<ProductResponse> response = await _mediator.Send(query, cancellationToken);
 
             if (response == null || !response.Any())

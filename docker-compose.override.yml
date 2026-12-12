@@ -6,6 +6,23 @@ services:
       - "27017:27017"
     volumes:
       - mongo_data:/data/db
+
+  basketdb:
+    container_name: basketdb
+    restart: always
+    ports:
+      - "6379:6379"
+
+  mongo-express:
+    image: mongo-express:1.0.2
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://catalogdb:27017/
+      ME_CONFIG_BASICAUTH_USERNAME: admin
+      ME_CONFIG_BASICAUTH_PASSWORD: local-dev
+    ports:
+      - "127.0.0.1:8081:8081"
+    depends_on:
+      - catalogdb
   
   catalog:
     environment:
@@ -20,13 +37,11 @@ services:
     ports:
       - "8000:8080"
 
-  mongo-express:
-    image: mongo-express:1.0.2
+  basket:
     environment:
-      ME_CONFIG_MONGODB_URL: mongodb://catalogdb:27017/
-      ME_CONFIG_BASICAUTH_USERNAME: admin
-      ME_CONFIG_BASICAUTH_PASSWORD: local-dev
-    ports:
-      - "127.0.0.1:8081:8081"
+      - ASPNETCORE_ENVIRONMENT=Development
+      - "CacheSettings__ConnectionString=basketdb:6379"
     depends_on:
-      - catalogdb
+      - basketdb
+    ports:
+      - "8001:8080"

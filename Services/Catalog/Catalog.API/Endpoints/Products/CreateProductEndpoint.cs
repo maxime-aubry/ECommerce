@@ -1,4 +1,5 @@
-﻿using Catalog.API.Requests;
+﻿using Catalog.API.Mappers;
+using Catalog.API.Requests;
 using Catalog.Application.Commands;
 using Catalog.Application.DTOs;
 using Catalog.Application.Mappers;
@@ -30,7 +31,7 @@ namespace Catalog.API.Endpoints.Products
 
         public override async Task HandleAsync(CreateProductRequest request, CancellationToken cancellationToken)
         {
-            CreateProductCommand command = request.Product.ToCommand();
+            CreateProductCommand command = EndpointMapper.ToCreateProductCommand(request);
             ProductResponse response = await _mediator.Send(command, cancellationToken);
             ProductDto dto = response.ToDto();
             await Send.OkAsync(dto, cancellationToken);

@@ -1,4 +1,5 @@
 using Catalog.API.Binding;
+using Catalog.API.Mappers;
 using Catalog.API.Requests;
 using Catalog.Application.DTOs;
 using Catalog.Application.Mappers;
@@ -47,7 +48,7 @@ namespace Catalog.API.Endpoints.Products
 
         public override async Task HandleAsync(SearchProductsRequest request, CancellationToken cancellationToken)
         {
-            SearchProductsQuery query = new SearchProductsQuery(request.CatalogSpecParams);
+            SearchProductsQuery query = EndpointMapper.ToSearchProductsQuery(request);
             Pagination<ProductResponse> response = await _mediator.Send(query, cancellationToken);
             Pagination<ProductDto> dto = response.ToDto();
             await Send.OkAsync(dto, cancellationToken);

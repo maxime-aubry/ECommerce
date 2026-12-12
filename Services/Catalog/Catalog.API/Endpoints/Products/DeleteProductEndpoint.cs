@@ -16,7 +16,7 @@ namespace Catalog.API.Endpoints.Products
 
         public override void Configure()
         {
-            Delete("/api/v1/Catalog/{id}");
+            Delete("/api/v1/Catalog/{productId}");
             AllowAnonymous();
             Summary((EndpointSummary<DeleteProductRequest> summary) =>
             {
@@ -27,7 +27,7 @@ namespace Catalog.API.Endpoints.Products
 
         public override async Task HandleAsync(DeleteProductRequest request, CancellationToken cancellationToken)
         {
-            DeleteProductByIdCommand command = new DeleteProductByIdCommand(request.Id);
+            DeleteProductByIdCommand command = new DeleteProductByIdCommand(request.ProductId);
             bool response = await _mediator.Send(command, cancellationToken);
 
             if (!response)
